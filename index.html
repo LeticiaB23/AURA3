@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA</title>
+    <link rel="icon" type="img/png" href="img/Favicon2.png">
+    <style>
+
+        .main-header {
+   background-color: #ff8f9e;
+    color: white;
+    padding: 10px 15px;
+    height: 50px;
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    z-index: 1001;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    width: 80px; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+}
+
+.header-left .header-icon-left {
+    height: 30px; 
+    width: auto;
+    cursor: pointer;
+}
+
+.header-center {
+    flex-grow: 1; 
+    text-align: center; 
+}
+
+.header-center .header-logo {
+    height: 50px; 
+    width: auto;
+    margin: 0;
+    vertical-align: middle; 
+}
+
+.header-right {
+    width: 80px; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+}
+
+.header-right .header-icon-right {
+    height: 25px;
+    width: auto;
+    cursor: pointer;
+    margin-left: 10px; 
+    margin-right: 30px;
+}
+ 
+    #main-nav {
+        position: fixed; 
+        top: 70px; 
+        width: 100%;
+        z-index: 1000; 
+        padding: 15px 0;
+        transition: background-color 0.3s ease;
+        position: fixed;
+    }
+    
+    .transparent-nav {
+        background-color: rgba(241, 15, 166, 0); 
+    }
+    
+    #main-nav:hover {
+        background-color: #4b2354; 
+        color: white !important; 
+    }
+    
+    .scrolled-nav {
+        background-color: #4b2354;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+    }
+    
+    #main-nav ul {
+        list-style: none;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        margin-bottom: 10px;
+    }
+    
+    #main-nav ul li {
+        display: inline;
+        margin: 0 20px;
+    }
+    
+    #main-nav ul li a {
+        color: #eb5084; 
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+    
+    .scrolled-nav a {
+        color: white !important;
+    }
+
+    *{
+      margin: 0;
+      padding: 0;
+    }
+
+    body{
+     margin: 0;
+    }
+
+ .banner-img {
+      position: relative;
+      background-image: url(IMG/banner3.png);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    body {
+       padding-top: 130px; 
+        font-family: "Montserrat", sans-serif;
+        background-color: #ffffff;
+        color: #4b2354;
+        text-align: center;
+        margin: 0;
+    }
+    .bannerotoño{
+      width: 100%;
+      
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .linea {
+      width: 80%;
+      height: 2px;
+      background-color: #ff9263;
+      margin: 10px auto 40px auto;
+    }
+
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding-bottom: 60px;
+    }
+
+    .producto {
+      width: 280px;
+      background-color: #fff;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 200px;
+      height: 400px;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      font-size: 1em;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+
+    .producto p {
+      font-size: 0.9em;
+      color: #555;
+      margin: 0;
+    }
+
+    .producto a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s;
+}
+
+.producto a:hover {
+  color: #ac4b17; 
+}
+
+TENDENCIAS
+h1 {
+      font-size: 2em;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .linea {
+      width: 80%;
+      height: 2px;
+      background-color: #b88ac3;
+      margin: 10px auto 40px auto;
+    }
+
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding-bottom: 60px;
+    }
+
+    .producto {
+      width: 280px;
+      background-color: #fff;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      font-size: 1em;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+
+    .producto p {
+      font-size: 0.9em;
+      color: #555;
+      margin: 0;
+    }
+
+    .producto a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s;
+}
+
+.producto a:hover {
+  color: #b88ac3; 
+}
+
+OFERTAS
+    h1 {
+      font-size: 2em;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .linea {
+      width: 80%;
+      height: 2px;
+      background-color: #b88ac3;
+      margin: 10px auto 40px auto;
+    }
+
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding-bottom: 60px;
+    }
+
+    .producto {
+      width: 280px;
+      background-color: #fff;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      font-size: 1em;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+
+    .producto p {
+      font-size: 0.9em;
+      color: #555;
+      margin: 0;
+    }
+
+    .producto a {
+        text-decoration: none;
+        color: inherit;
+        transition: color 0.2s;
+    }
+
+    .producto a:hover {
+        color: #b88ac3; 
+    }
+
+    footer {
+      background-color: #ff8f9e;
+      color: #fff;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-section {
+      flex: 1;
+      min-width: 250px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .social-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .social-list li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+
+    .social-list img {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+      opacity: 0.9;
+      filter: brightness(0) invert(1);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+    .contact-item img {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+      opacity: 0.9;
+      filter: brightness(0) invert(1);
+    }
+
+    .subscribe p {
+      margin-bottom: 15px;
+      line-height: 1.4;
+    }
+
+    .subscribe input {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      width: 240px;
+      color: #5e435c;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    .subscribe input::placeholder {
+      color: #999999;
+    }
+    .footer-bottom {
+      width: 100%;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.4);
+      padding-top: 15px;
+      font-size: 0.9rem;
+      color: #fff;
+      font-weight: 400;
+    }
+    .footer-bottom img {
+      display: block;
+      margin: 10px auto;
+      width: 100px;
+      opacity: 0.9;
+      filter: brightness(0) invert(1);
+    }
+
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1002; 
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5); 
+}
+
+.modal-contenido {
+  background-color: #ffffff; 
+  margin: 8% auto; 
+  padding: 30px;
+  border: none;
+  border-radius: 10px;
+  width: 90%; 
+  max-width: 400px; 
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.cerrar {
+  color: #aaa;
+  float: right;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1; 
+}
+
+.cerrar:hover,
+.cerrar:focus {
+  color: #4b2354;
+  text-decoration: none;
+}
+
+    </style>
+
+
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/header/compra.png" alt="Icono de Menú" class="header-icon-left" id="abrirModal">
+        </div>
+
+        <div class="header-center">
+            <img src="img/header/logo principal.png" alt="AURA Logo" class="header-logo">
+        </div>
+
+        <div class="header-right">
+            <img src="img/header/busqueda.png" alt="Icono de Menú" class="header-icon-right">
+            <img src="img/header/like.png" alt="Icono de Favoritos" class="header-icon-right" id="abrirModalFavoritos">
+        </div>
+    </header>
+
+    <div id="miModal" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>🛍️ Mi Carrito de Compras</h2>
+        <p>Aquí puedes ver tus productos y gestionar tu compra.</p>
+        
+        <ul style="list-style: none; padding: 0; text-align: left;">
+            <li>No haz agregado algún producto</li>
+            <li style="border-top: 1px solid #ddd; margin-top: 10px; padding-top: 10px; font-weight: bold;">TOTAL: $0 MXN</li>
+        </ul>
+        
+        <button style="background-color: #4b2354; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 15px;">Ir a Pagar</button>
+      </div>
+    </div>
+ 
+    <nav id="main-nav" class="transparent-nav">
+        <ul>
+            <li><a href="#seccion1">Temporada</a></li>
+            <li><a href="#seccion2">Tendencias</a></li>
+            <li><a href="#seccion3">Accesorios</a></li>
+            <li><a href="#seccion4">Ofertas</a></li>
+            <li><a href="#seccion5">Contacto</a></li>
+        </ul>
+    </nav>
+ 
+    <script>
+
+      /*carrito de compras*/
+      var modal = document.getElementById("miModal");
+      var btn = document.getElementById("abrirModal"); 
+      var span = document.getElementsByClassName("cerrar")[0]; 
+      btn.onclick = function() {
+        modal.style.display = "block";
+      }
+      span.onclick = function() {
+        modal.style.display = "none";
+      }
+      window.onclick = function(event) {
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      }
+      /*carrito de compras*/
+        document.addEventListener('DOMContentLoaded', function() {
+            const nav = document.getElementById('main-nav');
+            const scrollThreshold = 50; 
+        
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > scrollThreshold) {
+                    nav.classList.add('scrolled-nav');
+                    nav.classList.remove('transparent-nav');
+                } else {
+                    nav.classList.remove('scrolled-nav');
+                    nav.classList.add('transparent-nav');
+                }
+            });
+            window.dispatchEvent(new Event('scroll'));
+        });
+
+
+var modalFavoritos = document.getElementById("miModalFavoritos");
+var btnFavoritos = document.getElementById("abrirModalFavoritos"); 
+var spanFavoritos = document.getElementsByClassName("cerrarFavoritos")[0]; 
+
+btnFavoritos.onclick = function() {
+  modalFavoritos.style.display = "block";
+}
+
+
+    </script>
+
+    <div class="banner-img">
+        <img src="img/banner/banner3.png" alt="">
+    </div>
+
+    <center>
+        <h1> Marcas de ropa </h1>
+        <p> Patrocinado por AURA </p>>
+        </center> 
+    
+   <marquee scrollamount="8" direction="right">
+    <img src="img/carrusel/Untitled-2.png" width="1920x" height="100px">
+   </marquee>
+
+    <h1 id="seccion1">OTOÑO 2025</h1>
+  <div class="linea"></div>
+  <section>
+          <img src="img/otoño/OTOÑO.PNG" alt="Banner Tendencias" class="bannerotoño">
+  </div>
+
+  <div class="contenedor">
+    <div class="producto">
+      <img src="https://cdn5.coppel.com/pr/3528302-1.jpg?iresize=width:846,height:677" alt="Producto 1">
+      <h3><a href="https://www.coppel.com/pdp/saco-gris-lady-sun-para-mujer-pr-3528302" target="_blank">Saco Gris Lady Sun para Mujer</a></h3>
+
+      <p>$279.00 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://m.media-amazon.com/images/I/61fFDk4wBAL._AC_SX679_.jpg" alt="Producto 2">
+      <h3><a href="https://www.amazon.com.mx/GUESS-chamarra-acolchada-capucha-extraíble/dp/B0CJ6221P2/ref=sr_1_55?dib=eyJ2IjoiMSJ9.Yy4PW0N9UEg9VIEAeiwuynf8hOXesYBGf0mJCZAJRe_FRXXibowHFpqFPH4R8-ouj7mY4wLI73cO9BGgDeFim6chtd4kjA-Gi_7Iy_k6Q4Om639oW0cKUNo4YNRnHs9QXyF-l6iNN3ZyG1fgdiY2sNh1PaudPKqDELIeJR4ySaYqtZy1gN43dgE5cR6Biga-Tt3iECUyAILlqeRay9iXKPEc_V2KfW4PvXRCG7b0lJMKAKQQL8iv-CZa37GWUh2DtJ7fTDWE1VvD0r2d1v_KORkO_PWnDd5RHbbvIPcD7yQ.9CHGA2v19QZWrdp-92QfVXfLId3n3fhTAGqzt8XD4_g&dib_tag=se&qid=1760239692&refinements=p_n_intended_use_browse-bin%3A14145491011&s=apparel&sr=1-55&ufe=app_do%3Aamzn1.fos.de93fa6a-174c-4df7-be7c-5bc8e9c5a71b&th=1&psc=1" target="_blank">Chamarra Acolchada Capucha Extraíble</a></h3>
+      <p>$760.38 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img class="" src="https://image.hm.com/assets/hm/5a/49/5a49de24abb372860f44971d602eeb164cd38d34.jpg?imwidth=1260" alt="Producto 3">
+      <h3><a href="https://www2.hm.com/es_mx/productpage.0579541195.html" target="_blank">Cárdigan en punto fino</a></h3>
+      <p>$209.00 MXN</p>
+    </div>
+
+  <section>
+          <img src="img/TENDENCIAS2.png" alt="Banner Tendencias" class="banner">
+  </div>
+  </section>
+  <h1 id="seccion2">TENDENCIAS</h1>
+  <div class="linea"></div>
+
+  <div class="contenedor">
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/1 rosa.webp" alt="Producto 1">
+      <h3><a href="https://aspirepink.com/products/grandeur-rose%E2%84%A2-varsity-jacket" target="_blank">GRANDEUR ROSÉ™ VARSITY JACKET</a></h3>
+
+      <p>$267.49 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/2 morado.webp" alt="Producto 2">
+      <h3><a href="https://www.yitai.la/products/lavender-guipure-shorts" target="_blank">Lavender Guipure Shorts</a></h3>
+      <p>$140.00 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/3 pantalon.png" alt="Producto 3">
+      <h3><a href="https://chiclara.com/products/elegant-evening-lace-embroidered-denim-jeans" target="_blank">Lace Embroidered Denim Jeans</a></h3>
+      <p>$128.00 MXN</p>
+    </div>
+
+     <section>
+          <img src="img/tendencias y accsesorios/BANNER accesorios.png" alt="Banner accesorios" class="banner">
+  </div>
+  </section>
+
+     <h1 id="seccion3">ACCESORIOS</h1>
+  <div class="linea"></div>
+
+  <div class="contenedor">
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/accesorio 1.webp" alt="Producto 1">
+      <h3><a href="https://us.mingalondon.com/products/nova-star-claw-clip?pr_prod_strat=jac&pr_rec_id=306d3550b&pr_rec_pid=15048205500742&pr_ref_pid=8651914412358&pr_seq=uniform" target="_blank">Nova Star Claw Clip</a></h3>
+
+      <p>$666.69 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/accesorio 2.webp" alt="Producto 2">
+      <h3><a href="https://us.mingalondon.com/products/loving-bunny-beaded-necklace" target="_blank">Minga x Esther Bunny Beaded Necklace</a></h3>
+      <p>$797.00 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/tendencias y accsesorios/accesorio 3.webp" alt="Producto 3">
+      <h3><a href="https://us.mingalondon.com/products/girl-brain-pink-headband" target="_blank">Girl Brain Pink Headband</a></h3>
+      <p>$420.00 MXN</p>
+    </div>
+
+  </div>
+
+  <section>
+          <img src="img/ofertas/Banner ofertas.png" alt="Banner Tendencias" class="banner">
+  </div>
+  </section>
+
+<body>
+     <h1 id="seccion4">OFERTAS</h1>
+  <div class="linea"></div>
+
+  <div class="contenedor">
+    <div class="producto">
+      <img src="img/ofertas/sueter png.png" alt="Producto 1">
+      <h3><a href="https://www.cyamoda.com/sueter-rojo-botones/3114077.html" target="_blank">SUETER ABIERTO BOTONES</a></h3>
+
+      <p>$48.36 MXN
+</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/ofertas/Gabardina Midi Rosa.png" alt="Producto 2">
+      <h3><a href="https://www.cyamoda.com/gabardina-cafe-solapa/3113486.html" target="_blank">GABARDINA MIDI ROSA</a></h3>
+      <p>$26.86 MXN</p>
+    </div>
+
+    <div class="producto">
+      <img src="img/ofertas/Vestido Manga Corta.png" alt="Producto 3">
+      <h3><a href="https://www.cyamoda.com/vestido-manga-corta-flores/3108826.html" target="_blank">VESTIDO MANGA CORTA FLORES</a></h3>
+      <p>$42.98 MXN</p>
+    </div>
+  </div>
+
+    <footer id="seccion5">
+    <div class="footer-section">
+      <h3>Síguenos</h3>
+      <ul class="social-list">
+        <li><img src="img/footer/IGicon.png" alt="Instagram"> Instagram</li>
+        <li><img src="img/footer/FBicon.png" alt="Facebook"> Facebook</li>
+        <li><img src="img/footer/TTicon.png" alt="TikTok"> TikTok</li>
+        <li><img src="img/footer/PIicon.png" alt="Pinterest"> Pinterest</li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contacto</h3>
+      <div class="contact-item">
+        <img src="img/footer/correoicon.png" alt="Correo"> aura@corroreal.com
+      </div>
+      <div class="contact-item">
+        <img src="img/footer/Phoneicon.png" alt="Teléfono"> (656) 420 6969
+      </div>
+    </div>
+
+    <div class="footer-section subscribe">
+      <h3>Suscríbete</h3>
+      <p>¡Escribe tu correo para enterarte de lo último en ofertas!</p>
+      <input type="email" placeholder="ejemplo@correo.com" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 AURA, All rights reserved.</p>
+      <img src="img/footer/logofooter.png" alt="Logo AURA" width="307px" height="113px">
+    </div>
+  </footer>
+
+</body>
+</html>
